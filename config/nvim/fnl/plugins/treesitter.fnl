@@ -34,6 +34,7 @@
                                    :go
                                    :html
                                    :java
+                                   :janet_simple
                                    :javascript
                                    :typescript
                                    :json

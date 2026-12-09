@@ -21,6 +21,6 @@ end
 vim.api.nvim_create_autocmd({"FileType"}, {pattern = {"*"}, callback = start_treesitter})
 local function _3_()
   local treesitter = require("nvim-treesitter")
-  return treesitter.install({"bash", "clojure", "commonlisp", "dockerfile", "elixir", "fennel", "go", "html", "java", "javascript", "typescript", "json", "lua", "markdown", "nix", "ocaml", "rust", "yaml", "zig"})
+  return treesitter.install({"bash", "clojure", "commonlisp", "dockerfile", "elixir", "fennel", "go", "html", "java", "janet_simple", "javascript", "typescript", "json", "lua", "markdown", "nix", "ocaml", "rust", "yaml", "zig"})
 end
 return {{"nvim-treesitter/nvim-treesitter", build = ":TSUpdate", config = _3_, lazy = false}}
